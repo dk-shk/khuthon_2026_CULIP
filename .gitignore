@@ -1,0 +1,48 @@
+# --- Secrets / Credentials ---
+.env
+.env.local
+.env.*.local
+deploy/.env
+shipment/server/.env
+*.key
+*key*.json
+vertex_key.json
+gen-lang-client-*.json
+
+# --- Runtime data (실제 유저 정보 포함) ---
+data/
+*.jsonl
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# --- Virtual env / cache ---
+.venv/
+venv/
+.uv-cache/
+
+# --- Logs ---
+*.log
+uvicorn-*.log
+uvicorn-*.err.log
+uvicorn-*.out.log
+
+# --- Build / deploy artifacts ---
+*.zip
+khuthon-amazon-deploy.zip
+shipment/서버배포.zip
+shipment/프론트API명세.zip
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Allow ---
+!.env.example

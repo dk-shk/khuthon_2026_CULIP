@@ -1,0 +1,14 @@
+services:
+  api:
+    build:
+      context: .
+    image: ${DOCKERHUB_USERNAME}/khuthon-api:latest
+    platform: linux/arm64
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./vertex_key.json:/app/vertex_key.json:ro
+    env_file:
+      - .env
+    restart: unless-stopped
